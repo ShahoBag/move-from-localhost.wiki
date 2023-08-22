@@ -26,6 +26,4 @@ https://shahocamp.com
 
 https://khonakkala.com
 
-https://baharcooler.com
-
 As you can see all of these websites are non-English and all the products are looking sound.
