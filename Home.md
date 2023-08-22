@@ -4,6 +4,7 @@ Move From LocalHost helps developers to move their e-commerce WordPress website 
 
 As a web developer you may want to do the most of developing work and tests on a localhost platform. But moving to the online host can be tricky. 
 Lets say you have issues with uploading the hole directory to the host. License may not work, files can be missing, etc.
+
 However you can always your "uploads" folder and then move your woocomerce data to your new host. (This is after installing the theme)
 
 ## Why do I need this script?
